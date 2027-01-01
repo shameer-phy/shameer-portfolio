@@ -4,82 +4,125 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shameer Khan, automation developer</title>
-<meta name="claude:search" content="A one-page portfolio website for an automation developer who builds n8n, UiPath and AI agent workflows. Visitors read what he builds, watch three recorded project walkthroughs and find a way to get in touch. Cobalt title band, white panels and a drawn workflow diagram, like an engineering datasheet or a freelancer landing page.">
-<meta name="description" content="Automation developer building n8n, UiPath and AI agent workflows that take repetitive work off your team. Watch three recorded project walkthroughs.">
+<meta name="claude:search" content="A sales website for a freelance automation developer who builds n8n, UiPath, AI agent and voice agent automations. Visitors see the services, watch three recorded case study walkthroughs, read how a project runs and the answers to common questions, then book a call. Dark ink hero with a drawn workflow diagram, white sections and bright blue and coral accents, like an agency landing page.">
+<meta name="description" content="Automation developer building n8n, UiPath, AI agent and voice agent automations that give your team its hours back. Watch three recorded case studies and book a call.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#e8ebf5);--soft:light-dark(#4a5068,#a6adc6);
---pale:light-dark(#eef2ff,#121830);--line:light-dark(#d5dcf5,#24304f);--blue:#1240e0;--blue2:light-dark(#1240e0,#7d9bff);--acc:#ff5a36}
+--bg:light-dark(#ffffff,#0b0f1c);--ink:light-dark(#0c1020,#e9ecf6);--soft:light-dark(#4b5268,#a9b0c7);
+--pale:light-dark(#f3f5fc,#121830);--line:light-dark(#e1e5f2,#232c48);
+--night:#0b0f1c;--night2:#131a30;--blue:#3b5bfd;--blue2:light-dark(#2a47e0,#8aa0ff);--coral:#ff6a3d}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
 a{color:var(--blue2)}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-nav{background:var(--blue);color:#fff;position:sticky;top:0;z-index:5}
-nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
-nav b{font-family:"Space Grotesk";font-size:18px;margin-right:auto}
-nav a{color:#fff;text-decoration:none;font-size:15px;opacity:.9}
-nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
-@media(max-width:560px){nav .hide{display:none}}
-header{background:var(--blue);color:#fff;padding:40px 0 56px}
-header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
-@media(max-width:860px){header .wrap{grid-template-columns:minmax(0,1fr)}}
-header h1{font-size:clamp(34px,5vw,52px)}
-header p{font-size:18px;max-width:34em;color:#dbe3ff;margin:18px 0 26px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none}
-.btn.p{background:#fff;color:var(--blue)}
-.btn.s{border:1.5px solid #fff;color:#fff}
-.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.flow{width:100%;height:auto;display:block}
-.flow rect{fill:#0d34c0;stroke:#6e8cff;stroke-width:1.5}
-.flow .hot rect{fill:#fff;stroke:#fff}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer}
+.btn.cta{background:var(--coral);color:#fff}
+.btn.cta:hover{filter:brightness(1.06)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,15,28,.92);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #1d2540}
+nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
+nav .logo{font-family:"Space Grotesk";font-weight:700;font-size:19px;color:#fff;text-decoration:none;margin-right:auto}
+nav .logo span{color:var(--coral)}
+nav a.l{color:#cdd4ea;text-decoration:none;font-size:15px}
+nav a.l:hover{color:#fff}
+nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:760px){nav a.l{display:none}}
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#24306a 0%,transparent 60%),var(--night);color:#fff;padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(36px,5.2vw,58px)}
+.hero h1 em{font-style:normal;color:#9fb1ff}
+.hero p.sub{font-size:19px;color:#c3cae2;max-width:32em;margin:20px 0 30px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero small{display:block;margin-top:16px;color:#8e97b5;font-size:14px;max-width:34em}
+.flow{width:100%;height:auto;display:block;filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.flow .n rect{fill:#151d38;stroke:#34427a;stroke-width:1.5}
+.flow .n.hot rect{fill:var(--blue);stroke:var(--blue)}
+.flow .n.ok rect{fill:#13302a;stroke:#2b7a5e}
 .flow text{fill:#fff;font:600 13px Inter,sans-serif}
-.flow .hot text{fill:var(--blue)}
-.flow .sub{fill:#aebfff;font-weight:400;font-size:11px}
-.flow path{stroke:#8ea6ff;stroke-width:2;fill:none}
-.flow circle{fill:var(--acc)}
-section{padding:64px 0}
+.flow .s{fill:#8f9cc9;font-weight:400;font-size:11px}
+.flow .n.hot .s{fill:#dfe5ff}.flow .n.ok .s{fill:#8fd4b6}
+.flow path{stroke:#3a4a86;stroke-width:2;fill:none}
+.flow .dot{fill:var(--coral)}
+.flow .pulse{animation:p 2.4s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+.proof{background:var(--night2);color:#fff;border-top:1px solid #1d2540}
+.proof .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.proof div{padding:22px 18px;border-left:1px solid #1f2846}
+.proof div:first-child{border-left:0}
+.proof b{display:block;font-family:"Space Grotesk";font-size:28px;line-height:1.1}
+.proof span{color:#a5aecb;font-size:14px}
+section{padding:80px 0}
 section.alt{background:var(--pale)}
-h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
-.lead{color:var(--soft);max-width:44em;margin:0 0 32px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
-.card h3{font-size:20px;margin-bottom:8px}
-.card p{margin:0;color:var(--soft)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding:0;list-style:none}
-.tags li{font-size:13px;background:var(--pale);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
-.alt .tags li{background:var(--bg)}
-.proj{display:grid;gap:22px}
-.pj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg)}
-@media(max-width:800px){.pj{grid-template-columns:minmax(0,1fr)}}
-.pj img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;background:#fff}
-.pj h3{font-size:22px;margin-bottom:6px}
-.pj .stack{font-size:14px;color:var(--blue2);font-weight:600;margin:0 0 10px}
-.pj ul{margin:0 0 16px;padding-left:20px;color:var(--soft)}
-.pj li{margin-bottom:6px}
-.watch{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
-.watch:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.nums{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-bottom:28px}
-.num{border-left:4px solid var(--acc);padding:4px 0 4px 16px}
-.num b{display:block;font-family:"Space Grotesk";font-size:38px;line-height:1.1}
-.num span{color:var(--soft);font-size:15px}
-.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));counter-reset:s;padding:0;list-style:none;margin:0}
-.steps li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
-.steps b{display:block;font-family:"Space Grotesk";font-size:18px;margin-bottom:4px}
-.steps span{color:var(--soft);font-size:15px}
-.certs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
-.certs li{border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:14.5px;background:var(--bg)}
-#contact{background:var(--blue);color:#fff}
-#contact .lead{color:#dbe3ff}
-#contact .mail{font-family:"Space Grotesk";font-size:clamp(20px,3vw,30px);color:#fff;overflow-wrap:anywhere}
-footer{padding:22px 0;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+.kick{color:var(--blue2);font-weight:600;font-size:15px;margin:0 0 10px}
+h2{font-size:clamp(30px,3.8vw,44px);max-width:20em}
+.lead{color:var(--soft);max-width:44em;margin:14px 0 40px;font-size:17.5px}
+.pain{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.pain div{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg)}
+.pain b{display:block;font-family:"Space Grotesk";font-size:19px;margin-bottom:6px}
+.pain span{color:var(--soft);font-size:15.5px}
+.svc{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column}
+.card .ic{width:44px;height:44px;border-radius:10px;background:light-dark(#e8ecfb,#1a2242);display:grid;place-items:center;margin-bottom:16px;color:var(--blue2)}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0 0 14px;color:var(--soft)}
+.card ul{margin:0 0 16px;padding-left:18px;color:var(--soft);font-size:15.5px}
+.card li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto!important;padding:0!important;list-style:none}
+.tags li{font-size:12.5px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--soft);margin:0}
+.cases{display:grid;gap:28px}
+.case{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+@media(max-width:880px){.case{grid-template-columns:minmax(0,1fr)}}
+.player{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.player img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
+.player button{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(180deg,rgba(11,15,28,0) 40%,rgba(11,15,28,.78));cursor:pointer;display:flex;align-items:flex-end;padding:16px;color:#fff;font:600 15px Inter,sans-serif;gap:10px}
+.player button i{width:48px;height:48px;border-radius:50%;background:var(--coral);display:grid;place-items:center;font-style:normal}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.case h3{font-size:24px;margin-bottom:6px}
+.case .stack{font-size:14px;color:var(--blue2);font-weight:600;margin:0 0 16px}
+.case dl{margin:0;display:grid;gap:12px}
+.case dt{font-weight:600;font-size:14.5px}
+.case dd{margin:2px 0 0;color:var(--soft);font-size:15.5px}
+.case .open{display:inline-block;margin-top:12px;font-size:14.5px}
+.steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{border-top:3px solid var(--blue);padding:18px 4px 0}
+.steps li::before{counter-increment:s;content:"Step " counter(s);display:block;color:var(--blue2);font-weight:600;font-size:13.5px;margin-bottom:6px}
+.steps b{display:block;font-family:"Space Grotesk";font-size:20px;margin-bottom:6px}
+.steps span{color:var(--soft);font-size:15.5px}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+@media(max-width:880px){.why{grid-template-columns:minmax(0,1fr)}}
+.why ul.pts{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.why ul.pts li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
+.why ul.pts svg{color:var(--blue2);margin-top:3px}
+.why ul.pts b{display:block;font-size:17px}
+.why ul.pts span{color:var(--soft);font-size:15.5px}
+.big{display:grid;gap:14px}
+.big div{background:var(--night);color:#fff;border-radius:14px;padding:22px 24px}
+.big b{display:block;font-family:"Space Grotesk";font-size:clamp(34px,4vw,46px);line-height:1.05}
+.big span{color:#b3bbd6;font-size:15px}
+.certs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.certs li{border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:14px;background:var(--bg)}
+.faq{max-width:820px;margin-top:28px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;font-weight:600;font-size:18px;padding:14px 36px 14px 0;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:10px;font-size:24px;color:var(--blue2)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 16px;color:var(--soft)}
+.close{background:radial-gradient(900px 400px at 10% 120%,#2a3778 0%,transparent 60%),var(--night);color:#fff;text-align:center}
+.close h2{margin:0 auto;max-width:18em}
+.close .lead{color:#c3cae2;margin:16px auto 30px}
+.close .mail{display:block;margin-top:18px;color:#c3cae2;font-size:15px}
+.close .mail a{color:#fff}
+footer{background:var(--night);color:#8e97b5;font-size:13.5px;border-top:1px solid #1d2540;padding:22px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
 </head>
@@ -87,89 +130,141 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 <nav aria-label="Main">
   <div class="wrap">
-    <b>Shameer Khan</b>
-    <a class="hide" href="#build">What I build</a>
-    <a href="#work">Work</a>
-    <a class="hide" href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
+    <a class="logo" href="#top">shameer<span>.</span>pro</a>
+    <a class="l" href="#services">Services</a>
+    <a class="l" href="#work">Case studies</a>
+    <a class="l" href="#process">Process</a>
+    <a class="l" href="#faq">FAQ</a>
+    <a class="btn cta" href="mailto:shameer@shameer.pro?subject=Automation%20call">Book a call</a>
   </div>
 </nav>
 
-<header>
+<header class="hero" id="top">
   <div class="wrap">
     <div>
-      <h1>I build automations that take repetitive work off your team</h1>
-      <p>Automation developer working with n8n, UiPath, Make.com and AI agents. About 7.5 years in IT, including 5 years taking enterprise automation from first process review to live production.</p>
+      <h1>Give your team its hours back with <em>automation that runs itself</em></h1>
+      <p class="sub">I build n8n, UiPath and AI agent workflows that capture leads, sync your data, process documents and answer calls, with a person in the loop wherever it matters.</p>
       <div class="btns">
-        <a class="btn p" href="#work">Watch my work</a>
-        <a class="btn s" href="#contact">Get in touch</a>
+        <a class="btn cta" href="mailto:shameer@shameer.pro?subject=Automation%20call">Book a call</a>
+        <a class="btn ghost" href="#work">Watch the case studies</a>
       </div>
+      <small>A short call about one process that eats your team's time. You leave with a clear plan, whether we work together or not.</small>
     </div>
-    <svg class="flow" viewBox="0 0 560 330" role="img" aria-label="Diagram of an automation: a new lead arrives, AI scores it, a person approves, the email is sent and the CRM is updated">
-      <path d="M150 60 H215"/><path d="M345 60 H410"/>
-      <path d="M475 85 V125 Q475 145 455 145 H105 Q85 145 85 165 V195"/>
-      <path d="M150 225 H215"/><path d="M345 225 H410"/>
-      <path d="M475 250 V290 H350"/>
-      <g><rect x="20" y="30" width="130" height="60" rx="10"/><text x="38" y="56">New lead</text><text class="sub" x="38" y="74">Webhook or form</text></g>
-      <g><rect x="215" y="30" width="130" height="60" rx="10"/><text x="233" y="56">Enrich</text><text class="sub" x="233" y="74">API lookup</text></g>
-      <g class="hot"><rect x="410" y="30" width="130" height="60" rx="10"/><text x="428" y="56">AI scores it</text><text class="sub" x="428" y="74" style="fill:#4a63c9">LLM, JSON out</text></g>
-      <g><rect x="20" y="195" width="130" height="60" rx="10"/><text x="38" y="221">Human check</text><text class="sub" x="38" y="239">One-click approve</text></g>
-      <g><rect x="215" y="195" width="130" height="60" rx="10"/><text x="233" y="221">Send email</text><text class="sub" x="233" y="239">Gmail or Outlook</text></g>
-      <g><rect x="410" y="195" width="130" height="60" rx="10"/><text x="428" y="221">Update CRM</text><text class="sub" x="428" y="239">Sheets, Airtable</text></g>
-      <g><rect x="220" y="270" width="130" height="44" rx="10"/><text x="238" y="297">Log and alert</text></g>
-      <circle cx="182" cy="60" r="5"/><circle cx="378" cy="225" r="5"/>
+    <svg class="flow" viewBox="0 0 560 360" role="img" aria-label="Diagram of an automation: a new lead arrives, it is enriched, AI scores it, a person approves, the message is sent and the CRM is updated, with errors logged and alerted">
+      <path d="M150 64 H215"/><path d="M345 64 H410"/>
+      <path d="M475 92 V130 Q475 150 455 150 H105 Q85 150 85 170 V204"/>
+      <path d="M150 234 H215"/><path d="M345 234 H410"/>
+      <path d="M475 262 V306 H352"/>
+      <g class="n"><rect x="20" y="34" width="130" height="60" rx="12"/><text x="38" y="60">New lead</text><text class="s" x="38" y="78">Form, ad or webhook</text></g>
+      <g class="n"><rect x="215" y="34" width="130" height="60" rx="12"/><text x="233" y="60">Enrich</text><text class="s" x="233" y="78">Company data via API</text></g>
+      <g class="n hot"><rect x="410" y="34" width="130" height="60" rx="12"/><text x="428" y="60">AI scores it</text><text class="s" x="428" y="78">Against your criteria</text></g>
+      <g class="n"><rect x="20" y="204" width="130" height="60" rx="12"/><text x="38" y="230">You approve</text><text class="s" x="38" y="248">One click</text></g>
+      <g class="n"><rect x="215" y="204" width="130" height="60" rx="12"/><text x="233" y="230">Send</text><text class="s" x="233" y="248">Email or voice call</text></g>
+      <g class="n ok"><rect x="410" y="204" width="130" height="60" rx="12"/><text x="428" y="230">CRM updated</text><text class="s" x="428" y="248">Nothing to copy</text></g>
+      <g class="n"><rect x="222" y="284" width="130" height="46" rx="12"/><text x="240" y="312">Log and alert</text></g>
+      <circle class="dot pulse" cx="182" cy="64" r="5"/><circle class="dot pulse" cx="378" cy="64" r="5" style="animation-delay:.6s"/><circle class="dot pulse" cx="182" cy="234" r="5" style="animation-delay:1.2s"/><circle class="dot pulse" cx="378" cy="234" r="5" style="animation-delay:1.8s"/>
     </svg>
   </div>
 </header>
 
-<section id="build">
+<div class="proof" aria-label="Experience at a glance">
   <div class="wrap">
-    <h2>What I build</h2>
-    <p class="lead">Workflows that connect the tools you already use, with error handling, logs and a person in the loop where it matters.</p>
-    <div class="grid" id="services"></div>
+    <div><b>7.5 years</b><span>in IT, 5 in enterprise automation</span></div>
+    <div><b>800,000+</b><span>hours of productivity gains enabled through an automation CoE I helped scale</span></div>
+    <div><b>200,000+</b><span>manual hours a year saved by a team of two I led</span></div>
+    <div><b>3</b><span>UiPath professional certifications</span></div>
   </div>
-</section>
+</div>
 
-<section id="work" class="alt">
+<section>
   <div class="wrap">
-    <h2>Recorded project walkthroughs</h2>
-    <p class="lead">Three n8n builds, each explained on video from trigger to final output.</p>
-    <div class="proj" id="projects"></div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="wrap">
-    <h2>Enterprise automation experience</h2>
-    <p class="lead">Five years delivering automation in banking, finance and insurance, from process discovery to production support.</p>
-    <div class="nums">
-      <div class="num"><b>800,000+</b><span>hours of productivity gains enabled through an automation Center of Excellence I helped scale</span></div>
-      <div class="num"><b>200,000+</b><span>manual hours a year saved by automations from a team of two that I led</span></div>
-      <div class="num"><b>Live</b><span>AI chatbot and document automation projects running in production</span></div>
+    <p class="kick">Sound familiar?</p>
+    <h2>Your team is doing work a workflow could do</h2>
+    <p class="lead">Growing teams lose hours every week to the same few jobs. These are the ones I automate most.</p>
+    <div class="pain">
+      <div><b>Leads wait for a reply</b><span>New enquiries sit in an inbox or ad account until someone has time to copy them into the CRM.</span></div>
+      <div><b>Data lives in five tools</b><span>Payments, sheets and CRMs drift apart, and someone reconciles them by hand.</span></div>
+      <div><b>Documents get keyed in</b><span>Invoices, forms and resumes are read and typed up one at a time.</span></div>
+      <div><b>Calls go unanswered</b><span>After hours, or at busy times, callers reach voicemail and move on.</span></div>
     </div>
-    <h3 style="font-size:22px;margin:8px 0 14px">How I work</h3>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <p class="kick">Services</p>
+    <h2>What I can automate for you</h2>
+    <p class="lead">Every build comes with error handling, logging and alerts, so you hear about a problem before your customers do.</p>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <p class="kick">Case studies</p>
+    <h2>See real builds, start to finish</h2>
+    <p class="lead">Three n8n projects, each recorded as a walkthrough from trigger to final output. Press play to watch.</p>
+    <div class="cases" id="cases"></div>
+  </div>
+</section>
+
+<section id="process" class="alt">
+  <div class="wrap">
+    <p class="kick">How it works</p>
+    <h2>From first call to a workflow your team relies on</h2>
+    <p class="lead">A clear path with no surprises. You always know what is being built, and why.</p>
     <ol class="steps">
-      <li><b>Understand the process</b><span>We map the steps, the tools and where the time goes.</span></li>
-      <li><b>Build and test</b><span>I build the workflow with error handling and test it on real cases.</span></li>
-      <li><b>Go live</b><span>We deploy together, with alerts if anything fails.</span></li>
-      <li><b>Hand over</b><span>You get a walkthrough and notes so your team can run it.</span></li>
+      <li><b>Discovery call</b><span>We look at one process: the steps, the tools and where the time goes.</span></li>
+      <li><b>Scope and plan</b><span>You get a written proposal with what gets built, the timeline and the price.</span></li>
+      <li><b>Build and test</b><span>I build in your tools, test on real cases and show you progress as it takes shape.</span></li>
+      <li><b>Launch and handover</b><span>We go live together. You get a walkthrough video and notes so your team can run it.</span></li>
+      <li><b>Support</b><span>Alerts flag any failure. Ongoing support and new automations are there when you need them.</span></li>
     </ol>
-    <ul class="certs" aria-label="Certifications">
-      <li>UiPath Certified Automation Developer Professional</li>
-      <li>UiPath Certified Specialized AI Professional</li>
-      <li>UiPath Certified Agentic AI Associate</li>
-    </ul>
   </div>
 </section>
 
-<section id="contact">
-  <div class="wrap">
-    <h2>Have a process you want to automate?</h2>
-    <p class="lead">Tell me what takes up your team's time. I'll reply with how I'd approach it. Pricing is open to discussion and depends on scope.</p>
-    <p><a class="mail" href="mailto:shameer@shameer.pro">shameer@shameer.pro</a></p>
-    <div class="btns" style="margin-top:20px">
-      <a class="btn p" href="https://www.linkedin.com/in/shameerkhan">LinkedIn</a>
+<section>
+  <div class="wrap why">
+    <div>
+      <p class="kick">Why work with me</p>
+      <h2>Enterprise discipline, freelance speed</h2>
+      <p class="lead" style="margin-bottom:28px">I spent five years delivering automation for banking, finance and insurance, where a workflow that fails quietly is not an option. You get the same standards without the agency overhead.</p>
+      <ul class="pts">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>Built to keep running</b><span>Error handlers, audit trails and alerts come as standard, not as extras.</span></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>AI with a person in the loop</b><span>AI drafts, scores and sorts. You approve what goes out.</span></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>The right tool for the job</b><span>n8n, Make.com, UiPath or plain APIs. I recommend what fits your process and budget.</span></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><b>One person from start to finish</b><span>The person on your discovery call is the person who builds and supports your workflow.</span></div></li>
+      </ul>
     </div>
+    <div>
+      <div class="big">
+        <div><b>800,000+</b><span>hours of productivity gains enabled through an automation Center of Excellence I helped scale</span></div>
+        <div><b>200,000+</b><span>manual hours saved each year by automations from a team of two I led</span></div>
+        <div><b>Live</b><span>AI chatbot and document automation projects running in production</span></div>
+      </div>
+      <ul class="certs" aria-label="Certifications">
+        <li>UiPath Certified Automation Developer Professional</li>
+        <li>UiPath Certified Specialized AI Professional</li>
+        <li>UiPath Certified Agentic AI Associate</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <p class="kick">FAQ</p>
+    <h2>Questions clients ask before we start</h2>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<section class="close" id="contact">
+  <div class="wrap">
+    <h2>Which process would you automate first?</h2>
+    <p class="lead">Tell me what takes up your team's week. I'll reply with how I would automate it and what it would take.</p>
+    <a class="btn cta" href="mailto:shameer@shameer.pro?subject=Automation%20call">Book a call</a>
+    <span class="mail">Or email <a href="mailto:shameer@shameer.pro">shameer@shameer.pro</a> · <a href="https://www.linkedin.com/in/shameerkhan">LinkedIn</a></span>
   </div>
 </section>
 
@@ -182,28 +277,59 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 <script>
 {
+  const ic = {
+    flow:'<path d="M4 6h6v4H4zM14 14h6v4h-6zM10 8h2a2 2 0 0 1 2 2v4"/>',
+    ai:'<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/>',
+    voice:'<path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/>',
+    lead:'<path d="M3 5h18l-7 8v6l-4-2v-4z"/>',
+    doc:'<path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/>',
+    sync:'<path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/>'
+  };
   const services = [
-    {t:'n8n workflows', d:'Multi-step workflows with webhooks, APIs, scheduled runs and a global error handler.', k:['n8n','Webhooks','REST APIs','Error handling']},
-    {t:'UiPath automation', d:'Attended and unattended robots, document processing and apps on the UiPath platform.', k:['Studio','Orchestrator','REFramework','Document Understanding','Data Fabric','Coded Apps','UiPath Apps']},
-    {t:'AI agents and LLM workflows', d:'LLMs that score, extract and decide, agents that call your workflows as tools, and RAG over your documents.', k:['LLMs','AI agents','RAG','Structured output']},
-    {t:'Voice agents', d:'Voice agents built on the ElevenLabs APIs, connected to your workflows.', k:['ElevenLabs','APIs']},
-    {t:'Lead and CRM automation', d:'Facebook lead capture, GoHighLevel flows and outbound sequences that move leads without copy and paste.', k:['Make.com','GoHighLevel','Facebook leads']},
-    {t:'Integrations', d:'The tools your team already uses, kept in sync.', k:['Airtable','Google Sheets','Gmail','Slack','Stripe','Clay']}
+    {i:'flow', t:'Workflow automation', d:'Connect the tools your team already uses so work moves on its own, with no copy and paste.', b:['Multi-step n8n and Make.com workflows','Webhooks, REST APIs and scheduled runs','Global error handler with email alerts'], k:['n8n','Make.com','Webhooks','REST APIs']},
+    {i:'ai', t:'AI agents and LLM workflows', d:'Let AI read, score, extract and draft, while your team approves what matters.', b:['Lead and candidate scoring against your criteria','Agents that call your workflows as tools','Answers grounded in your own documents (RAG)'], k:['LLMs','AI agents','RAG','Structured output']},
+    {i:'voice', t:'AI voice agents', d:'Voice agents that answer, qualify and route calls, connected to your CRM and workflows.', b:['Built on the ElevenLabs APIs','Call outcomes written back to your tools','Hand-off to a person when needed'], k:['ElevenLabs','APIs','CRM']},
+    {i:'lead', t:'Lead and CRM automation', d:'Every new lead is captured, routed and followed up without anyone retyping it.', b:['Facebook lead capture into your CRM','GoHighLevel flows and follow-ups','Outbound sequences with approval steps'], k:['GoHighLevel','Make.com','Facebook leads','n8n']},
+    {i:'doc', t:'UiPath RPA and documents', d:'Automate legacy systems and paperwork, even where there is no API.', b:['Attended and unattended robots','Document Understanding for invoices and forms','Apps and data with UiPath Apps and Data Fabric'], k:['Studio','Orchestrator','REFramework','Document Understanding','Coded Apps']},
+    {i:'sync', t:'Data sync and reporting', d:'Keep payments, sheets and CRMs in step, and get a summary when each run finishes.', b:['Incremental syncs with de-duplication','Airtable and Google Sheets as a source of truth','Run summaries to email or Slack'], k:['Stripe','Airtable','Google Sheets','Slack']}
   ];
-  const projects = [
-    {t:'Deal sourcing and outreach automation', img:'cover1_deal_sourcing.webp', s:'n8n, Clay, Airtable, Gmail, LLM', v:'https://www.loom.com/share/e4e37ccef95b4fe3888e5f2bd287ae1d',
-     b:['Seven n8n workflows and a global error handler. Clay finds companies, Airtable is the single source of truth, emails are verified and an LLM scores each company against acquisition criteria, with its reasoning logged.','Drafts tailored outreach in Gmail, waits for one operator approval, then sends, monitors replies and writes deal briefs, with an audit trail and email error alerts.']},
-    {t:'Stripe to Google Sheets charge sync', img:'cover2_stripe_sync.webp', s:'n8n, Stripe API, Google Sheets', v:'https://www.loom.com/share/7626148fa91b464b97c6802a91a47db3',
-     b:['Scheduled workflow that fetches only charges newer than the last synced date from the Stripe API, with pagination.','Filters paid charges, removes duplicates by charge ID, writes to the sheet and emails a summary or the failing node.']},
-    {t:'AI candidate screening for recruiters', img:'cover3_candidate_screening.webp', s:'n8n, LLM, Google Sheets, Slack', v:'https://www.loom.com/share/02c4f7a549564f119de60675bd950c0d',
-     b:['Form-triggered workflow that validates each application and PDF resume, and has an LLM score it against the job description as structured JSON.','Sends Slack alerts for priority candidates and delayed rejections to others, and logs results and errors to Google Sheets.']}
+  const cases = [
+    {t:'Deal sourcing and outreach automation', img:'cover1_deal_sourcing.webp', id:'e4e37ccef95b4fe3888e5f2bd287ae1d', s:'n8n, Clay, Airtable, Gmail, LLM',
+     p:'Finding acquisition targets, checking each one against the criteria and writing to them is slow, manual research.',
+     b:'Seven n8n workflows and a global error handler. Clay finds companies, Airtable holds every record, emails are verified and an LLM scores each company against the acquisition criteria, with its reasoning logged.',
+     r:'Tailored outreach is drafted in Gmail and waits for one operator approval. It then sends, watches for replies and writes a deal brief, with an audit trail and email alerts on any error.'},
+    {t:'Stripe to Google Sheets charge sync', img:'cover2_stripe_sync.webp', id:'7626148fa91b464b97c6802a91a47db3', s:'n8n, Stripe API, Google Sheets',
+     p:'Finance needs paid charges in a sheet, without gaps, duplicates or someone exporting them by hand.',
+     b:'A scheduled workflow fetches only charges newer than the last synced date from the Stripe API, with pagination, filters to paid charges and removes duplicates by charge ID.',
+     r:'The sheet stays current on its own. Each run emails a summary, or names the exact step that failed.'},
+    {t:'AI candidate screening for recruiters', img:'cover3_candidate_screening.webp', id:'02c4f7a549564f119de60675bd950c0d', s:'n8n, LLM, Google Sheets, Slack',
+     p:'Recruiters read every application and resume by hand before they can spot the strongest candidates.',
+     b:'A form-triggered workflow validates each application and PDF resume, then an LLM scores it against the job description and returns structured JSON.',
+     r:'Priority candidates trigger a Slack alert, others get a delayed rejection, and every result and error is logged to Google Sheets.'}
   ];
-  document.getElementById('services').innerHTML = services.map(x =>
-    `<div class="card"><h3>${x.t}</h3><p>${x.d}</p><ul class="tags">${x.k.map(k=>`<li>${k}</li>`).join('')}</ul></div>`).join('');
-  document.getElementById('projects').innerHTML = projects.map(p =>
-    `<article class="pj"><img src="${p.img}" alt="n8n workflow canvas for ${p.t}" loading="lazy" width="1052" height="412">
-     <div><h3>${p.t}</h3><p class="stack">${p.s}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul>
-     <a class="watch" href="${p.v}" target="_blank" rel="noopener">Watch the walkthrough</a></div></article>`).join('');
+  const faqs = [
+    ['What kind of processes can you automate?','Anything rule-based that moves data between tools or documents: lead handling, CRM updates, reporting, document processing, approvals, outreach and call handling. If you are unsure, bring the process to the call and I will tell you honestly whether automation is worth it.'],
+    ['Which platform will you use?','The one that fits your process and budget. n8n and Make.com suit cloud tools and APIs. UiPath suits legacy systems, desktop apps and documents. I explain the trade-offs before we start.'],
+    ['How is pricing worked out?','It depends on the scope. After the discovery call you get a written proposal with what gets built, the timeline and the price, so you can decide with the full picture.'],
+    ['We are in a different time zone. Does that work?','Yes. I work remotely and agree overlap hours and a regular update rhythm with each client, so you always know where the build stands.'],
+    ['What happens if something breaks after launch?','Workflows are built with error handling and alerts, so failures are caught early and point to the exact step. Ongoing support is available after handover.'],
+    ['Will my team be able to run it?','Yes. Every handover includes a walkthrough video and notes, and I can train the people who will use it.']
+  ];
+  const $ = id => document.getElementById(id);
+  $('svc').innerHTML = services.map(s => `<article class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[s.i]}</svg></div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.b.map(x=>`<li>${x}</li>`).join('')}</ul><ul class="tags">${s.k.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+  $('cases').innerHTML = cases.map((c,n) => `<article class="case">
+    <div><div class="player" id="pl${n}"><img src="${c.img}" alt="n8n workflow canvas for ${c.t}" loading="lazy"><button type="button" data-n="${n}" aria-label="Play the ${c.t} walkthrough"><i aria-hidden="true">▶</i>Watch the walkthrough</button></div>
+    <a class="open" href="https://www.loom.com/share/${c.id}" target="_blank" rel="noopener">Open the video on Loom</a></div>
+    <div><h3>${c.t}</h3><p class="stack">${c.s}</p><dl><div><dt>The problem</dt><dd>${c.p}</dd></div><div><dt>What I built</dt><dd>${c.b}</dd></div><div><dt>What it does now</dt><dd>${c.r}</dd></div></dl></div></article>`).join('');
+  $('faqs').innerHTML = faqs.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+  $('cases').addEventListener('click', e => {
+    const b = e.target.closest('button[data-n]'); if (!b) return;
+    const c = cases[b.dataset.n], box = $('pl' + b.dataset.n);
+    const f = document.createElement('iframe');
+    f.src = 'https://www.loom.com/embed/' + c.id + '?autoplay=1';
+    f.title = c.t + ' walkthrough'; f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
+    box.replaceChildren(f);
+  });
 }
 </script>
 <!-- Visitor analytics (Umami, cookieless). Added once the account exists:
