@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shameer Khan, automation developer</title>
+<meta name="claude:search" content="A one-page portfolio website for an automation developer who builds n8n, UiPath and AI agent workflows. Visitors read what he builds, watch three recorded project walkthroughs and find a way to get in touch. Cobalt title band, white panels and a drawn workflow diagram, like an engineering datasheet or a freelancer landing page.">
+<meta name="description" content="Automation developer building n8n, UiPath and AI agent workflows that take repetitive work off your team. Watch three recorded project walkthroughs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#e8ebf5);--soft:light-dark(#4a5068,#a6adc6);
+--pale:light-dark(#eef2ff,#121830);--line:light-dark(#d5dcf5,#24304f);--blue:#1240e0;--blue2:light-dark(#1240e0,#7d9bff);--acc:#ff5a36}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+a{color:var(--blue2)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{background:var(--blue);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
+nav b{font-family:"Space Grotesk";font-size:18px;margin-right:auto}
+nav a{color:#fff;text-decoration:none;font-size:15px;opacity:.9}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+@media(max-width:560px){nav .hide{display:none}}
+header{background:var(--blue);color:#fff;padding:40px 0 56px}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+@media(max-width:860px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+header h1{font-size:clamp(34px,5vw,52px)}
+header p{font-size:18px;max-width:34em;color:#dbe3ff;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none}
+.btn.p{background:#fff;color:var(--blue)}
+.btn.s{border:1.5px solid #fff;color:#fff}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.flow{width:100%;height:auto;display:block}
+.flow rect{fill:#0d34c0;stroke:#6e8cff;stroke-width:1.5}
+.flow .hot rect{fill:#fff;stroke:#fff}
+.flow text{fill:#fff;font:600 13px Inter,sans-serif}
+.flow .hot text{fill:var(--blue)}
+.flow .sub{fill:#aebfff;font-weight:400;font-size:11px}
+.flow path{stroke:#8ea6ff;stroke-width:2;fill:none}
+.flow circle{fill:var(--acc)}
+section{padding:64px 0}
+section.alt{background:var(--pale)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
+.lead{color:var(--soft);max-width:44em;margin:0 0 32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{margin:0;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding:0;list-style:none}
+.tags li{font-size:13px;background:var(--pale);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+.alt .tags li{background:var(--bg)}
+.proj{display:grid;gap:22px}
+.pj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg)}
+@media(max-width:800px){.pj{grid-template-columns:minmax(0,1fr)}}
+.pj img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block;background:#fff}
+.pj h3{font-size:22px;margin-bottom:6px}
+.pj .stack{font-size:14px;color:var(--blue2);font-weight:600;margin:0 0 10px}
+.pj ul{margin:0 0 16px;padding-left:20px;color:var(--soft)}
+.pj li{margin-bottom:6px}
+.watch{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
+.watch:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.nums{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-bottom:28px}
+.num{border-left:4px solid var(--acc);padding:4px 0 4px 16px}
+.num b{display:block;font-family:"Space Grotesk";font-size:38px;line-height:1.1}
+.num span{color:var(--soft);font-size:15px}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
+.steps b{display:block;font-family:"Space Grotesk";font-size:18px;margin-bottom:4px}
+.steps span{color:var(--soft);font-size:15px}
+.certs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.certs li{border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:14.5px;background:var(--bg)}
+#contact{background:var(--blue);color:#fff}
+#contact .lead{color:#dbe3ff}
+#contact .mail{font-family:"Space Grotesk";font-size:clamp(20px,3vw,30px);color:#fff;overflow-wrap:anywhere}
+footer{padding:22px 0;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <b>Shameer Khan</b>
+    <a class="hide" href="#build">What I build</a>
+    <a href="#work">Work</a>
+    <a class="hide" href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div>
+      <h1>I build automations that take repetitive work off your team</h1>
+      <p>Automation developer working with n8n, UiPath, Make.com and AI agents. About 7.5 years in IT, including 5 years taking enterprise automation from first process review to live production.</p>
+      <div class="btns">
+        <a class="btn p" href="#work">Watch my work</a>
+        <a class="btn s" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <svg class="flow" viewBox="0 0 560 330" role="img" aria-label="Diagram of an automation: a new lead arrives, AI scores it, a person approves, the email is sent and the CRM is updated">
+      <path d="M150 60 H215"/><path d="M345 60 H410"/>
+      <path d="M475 85 V125 Q475 145 455 145 H105 Q85 145 85 165 V195"/>
+      <path d="M150 225 H215"/><path d="M345 225 H410"/>
+      <path d="M475 250 V290 H350"/>
+      <g><rect x="20" y="30" width="130" height="60" rx="10"/><text x="38" y="56">New lead</text><text class="sub" x="38" y="74">Webhook or form</text></g>
+      <g><rect x="215" y="30" width="130" height="60" rx="10"/><text x="233" y="56">Enrich</text><text class="sub" x="233" y="74">API lookup</text></g>
+      <g class="hot"><rect x="410" y="30" width="130" height="60" rx="10"/><text x="428" y="56">AI scores it</text><text class="sub" x="428" y="74" style="fill:#4a63c9">LLM, JSON out</text></g>
+      <g><rect x="20" y="195" width="130" height="60" rx="10"/><text x="38" y="221">Human check</text><text class="sub" x="38" y="239">One-click approve</text></g>
+      <g><rect x="215" y="195" width="130" height="60" rx="10"/><text x="233" y="221">Send email</text><text class="sub" x="233" y="239">Gmail or Outlook</text></g>
+      <g><rect x="410" y="195" width="130" height="60" rx="10"/><text x="428" y="221">Update CRM</text><text class="sub" x="428" y="239">Sheets, Airtable</text></g>
+      <g><rect x="220" y="270" width="130" height="44" rx="10"/><text x="238" y="297">Log and alert</text></g>
+      <circle cx="182" cy="60" r="5"/><circle cx="378" cy="225" r="5"/>
+    </svg>
+  </div>
+</header>
+
+<section id="build">
+  <div class="wrap">
+    <h2>What I build</h2>
+    <p class="lead">Workflows that connect the tools you already use, with error handling, logs and a person in the loop where it matters.</p>
+    <div class="grid" id="services"></div>
+  </div>
+</section>
+
+<section id="work" class="alt">
+  <div class="wrap">
+    <h2>Recorded project walkthroughs</h2>
+    <p class="lead">Three n8n builds, each explained on video from trigger to final output.</p>
+    <div class="proj" id="projects"></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Enterprise automation experience</h2>
+    <p class="lead">Five years delivering automation in banking, finance and insurance, from process discovery to production support.</p>
+    <div class="nums">
+      <div class="num"><b>800,000+</b><span>hours of productivity gains enabled through an automation Center of Excellence I helped scale</span></div>
+      <div class="num"><b>200,000+</b><span>manual hours a year saved by automations from a team of two that I led</span></div>
+      <div class="num"><b>Live</b><span>AI chatbot and document automation projects running in production</span></div>
+    </div>
+    <h3 style="font-size:22px;margin:8px 0 14px">How I work</h3>
+    <ol class="steps">
+      <li><b>Understand the process</b><span>We map the steps, the tools and where the time goes.</span></li>
+      <li><b>Build and test</b><span>I build the workflow with error handling and test it on real cases.</span></li>
+      <li><b>Go live</b><span>We deploy together, with alerts if anything fails.</span></li>
+      <li><b>Hand over</b><span>You get a walkthrough and notes so your team can run it.</span></li>
+    </ol>
+    <ul class="certs" aria-label="Certifications">
+      <li>UiPath Certified Automation Developer Professional</li>
+      <li>UiPath Certified Specialized AI Professional</li>
+      <li>UiPath Certified Agentic AI Associate</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Have a process you want to automate?</h2>
+    <p class="lead">Tell me what takes up your team's time. I'll reply with how I'd approach it. Pricing is open to discussion and depends on scope.</p>
+    <p><a class="mail" href="mailto:shameer@shameer.pro">shameer@shameer.pro</a></p>
+    <div class="btns" style="margin-top:20px">
+      <a class="btn p" href="https://www.linkedin.com/in/shameerkhan">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2027 Shameer Khan</span>
+    <span>This site counts visits with cookieless analytics. No cookies, no personal data stored.</span>
+  </div>
+</footer>
+
+<script>
+{
+  const services = [
+    {t:'n8n workflows', d:'Multi-step workflows with webhooks, APIs, scheduled runs and a global error handler.', k:['n8n','Webhooks','REST APIs','Error handling']},
+    {t:'UiPath automation', d:'Attended and unattended robots, document processing and apps on the UiPath platform.', k:['Studio','Orchestrator','REFramework','Document Understanding','Data Fabric','Coded Apps','UiPath Apps']},
+    {t:'AI agents and LLM workflows', d:'LLMs that score, extract and decide, agents that call your workflows as tools, and RAG over your documents.', k:['LLMs','AI agents','RAG','Structured output']},
+    {t:'Voice agents', d:'Voice agents built on the ElevenLabs APIs, connected to your workflows.', k:['ElevenLabs','APIs']},
+    {t:'Lead and CRM automation', d:'Facebook lead capture, GoHighLevel flows and outbound sequences that move leads without copy and paste.', k:['Make.com','GoHighLevel','Facebook leads']},
+    {t:'Integrations', d:'The tools your team already uses, kept in sync.', k:['Airtable','Google Sheets','Gmail','Slack','Stripe','Clay']}
+  ];
+  const projects = [
+    {t:'Deal sourcing and outreach automation', img:'cover1_deal_sourcing.webp', s:'n8n, Clay, Airtable, Gmail, LLM', v:'https://www.loom.com/share/e4e37ccef95b4fe3888e5f2bd287ae1d',
+     b:['Seven n8n workflows and a global error handler. Clay finds companies, Airtable is the single source of truth, emails are verified and an LLM scores each company against acquisition criteria, with its reasoning logged.','Drafts tailored outreach in Gmail, waits for one operator approval, then sends, monitors replies and writes deal briefs, with an audit trail and email error alerts.']},
+    {t:'Stripe to Google Sheets charge sync', img:'cover2_stripe_sync.webp', s:'n8n, Stripe API, Google Sheets', v:'https://www.loom.com/share/7626148fa91b464b97c6802a91a47db3',
+     b:['Scheduled workflow that fetches only charges newer than the last synced date from the Stripe API, with pagination.','Filters paid charges, removes duplicates by charge ID, writes to the sheet and emails a summary or the failing node.']},
+    {t:'AI candidate screening for recruiters', img:'cover3_candidate_screening.webp', s:'n8n, LLM, Google Sheets, Slack', v:'https://www.loom.com/share/02c4f7a549564f119de60675bd950c0d',
+     b:['Form-triggered workflow that validates each application and PDF resume, and has an LLM score it against the job description as structured JSON.','Sends Slack alerts for priority candidates and delayed rejections to others, and logs results and errors to Google Sheets.']}
+  ];
+  document.getElementById('services').innerHTML = services.map(x =>
+    `<div class="card"><h3>${x.t}</h3><p>${x.d}</p><ul class="tags">${x.k.map(k=>`<li>${k}</li>`).join('')}</ul></div>`).join('');
+  document.getElementById('projects').innerHTML = projects.map(p =>
+    `<article class="pj"><img src="${p.img}" alt="n8n workflow canvas for ${p.t}" loading="lazy" width="1052" height="412">
+     <div><h3>${p.t}</h3><p class="stack">${p.s}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul>
+     <a class="watch" href="${p.v}" target="_blank" rel="noopener">Watch the walkthrough</a></div></article>`).join('');
+}
+</script>
+<!-- Visitor analytics (Umami, cookieless). Added once the account exists:
+<script defer src="https://cloud.umami.is/script.js" data-website-id="WEBSITE-ID"></script>
+-->
+</body>
+</html>
