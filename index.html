@@ -129,6 +129,25 @@ h2{font-size:clamp(30px,3.8vw,44px);max-width:20em}
 .close .lead{color:#c3cae2;margin:16px auto 30px}
 .close .mail{display:block;margin-top:18px;color:#c3cae2;font-size:15px}
 .close .mail a{color:#fff}
+.lead-form{max-width:640px;margin:0 auto;text-align:left;background:#121933;border:1px solid #26305a;border-radius:16px;padding:26px}
+.lead-form .row{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.lead-form label{display:block;font-size:14.5px;font-weight:600;color:#dfe4f5;margin-bottom:16px}
+.lead-form .opt{font-weight:400;color:#8e97b5}
+.lead-form input,.lead-form textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:12px 14px;border-radius:10px;border:1px solid #2c3760;background:#0b1024;color:#fff;font:inherit;font-size:16px;font-weight:400}
+.lead-form textarea{resize:vertical;min-height:110px}
+.lead-form input::placeholder,.lead-form textarea::placeholder{color:#6d7697}
+.lead-form input:focus,.lead-form textarea:focus{outline:none;border-color:var(--coral);box-shadow:0 0 0 3px rgba(255,106,61,.25)}
+.lead-form [aria-invalid="true"]{border-color:#ff8a6b}
+.lead-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.lead-form .err{margin:0 0 14px;padding:10px 14px;border-radius:10px;background:rgba(255,106,61,.12);border:1px solid rgba(255,106,61,.4);color:#ffc2b1;font-size:14.5px}
+.lead-form .btn{width:100%}
+.lead-form .btn[disabled]{opacity:.7;cursor:wait}
+.lead-form .note{margin:12px 0 0;font-size:13.5px;color:#8e97b5;text-align:center}
+.done{max-width:640px;margin:0 auto;background:#121933;border:1px solid #26305a;border-radius:16px;padding:34px 26px;color:#7ee2a8}
+.done:focus{outline:none}
+.done h3{color:#fff;margin:12px 0 8px;font-size:22px}
+.done p{color:#c3cae2;margin:0}
+@media (max-width:600px){.lead-form{padding:20px}.lead-form .row{grid-template-columns:1fr}}
 footer{background:var(--night);color:#8e97b5;font-size:13.5px;border-top:1px solid #1d2540;padding:22px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
@@ -142,7 +161,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <a class="l" href="#work">Case studies</a>
     <a class="l" href="#process">Process</a>
     <a class="l" href="#faq">FAQ</a>
-    <a class="btn cta" href="mailto:shameer@shameer.pro?subject=Automation%20call">Get in touch</a>
+    <a class="btn cta" href="#contact">Get in touch</a>
   </div>
 </nav>
 
@@ -153,7 +172,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <h1>Put <em>AI agents</em> to work on your team's busywork</h1>
       <p class="sub">I build AI agent, n8n, UiPath and Make workflows that read emails and documents, qualify leads, answer calls and keep your systems in sync, with AI making the judgment calls and a person checking wherever it matters.</p>
       <div class="btns">
-        <a class="btn cta" href="mailto:shameer@shameer.pro?subject=Automation%20call">Get in touch</a>
+        <a class="btn cta" href="#contact">Get in touch</a>
         <a class="btn ghost" href="#work">Watch the case studies</a>
       </div>
       <small>A short call about one process that eats your team's time. You leave with a clear plan, whether we work together or not.</small>
@@ -277,16 +296,32 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <section class="close" id="contact">
   <div class="wrap">
     <h2>Which task would you hand to an AI agent first?</h2>
-    <p class="lead">Tell me what takes up your team's week. I'll reply with how an AI automation could take it off your plate and what it would take.</p>
-    <a class="btn cta" href="mailto:shameer@shameer.pro?subject=Automation%20call">Get in touch</a>
-    <span class="mail">Or email <a href="mailto:shameer@shameer.pro">shameer@shameer.pro</a> · <a href="https://www.linkedin.com/in/shameerkhan">LinkedIn</a></span>
+    <p class="lead">Tell me what takes up your team's week. I'll get back to you personally with how an AI automation could take it off your plate.</p>
+    <form class="lead-form" id="leadForm" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
+      <div class="row">
+        <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        <label>Phone <span class="opt">(optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      </div>
+      <label>What would you like to automate?<textarea name="task" rows="4" required maxlength="2000" placeholder="For example: we copy leads from our forms into the CRM by hand and follow up late."></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="err" id="formErr" role="alert" hidden></p>
+      <button class="btn cta" type="submit" id="formBtn">Send message</button>
+      <p class="note">I read and reply to every message myself. Your details are used only to get back to you.</p>
+    </form>
+    <div class="done" id="formDone" hidden tabindex="-1">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
+      <h3 id="doneTitle">Thanks, your message is in</h3>
+      <p id="doneText">I've sent a confirmation to your inbox and I'll reply shortly to arrange a time to talk.</p>
+    </div>
+    <span class="mail">Prefer email? Write to <a href="mailto:shameer@shameer.pro">shameer@shameer.pro</a> · <a href="https://www.linkedin.com/in/shameerkhan">LinkedIn</a></span>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <span>© 2027 Shameer Khan</span>
-    <span>This site counts visits with cookieless analytics. No cookies, no personal data stored.</span>
+    <span>This site uses cookieless analytics. Details you send through the form are used only to reply to you.</span>
   </div>
 </footer>
 
@@ -346,6 +381,41 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     f.src = 'https://www.loom.com/embed/' + c.id + '?autoplay=1';
     f.title = c.t + ' walkthrough'; f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
     box.replaceChildren(f);
+  });
+}
+
+{
+  const FORM_URL = 'https://script.google.com/macros/s/AKfycbxB0zjBKWtJG9kjrlErOAY3N7bR8FOnVL1n6pgHLHOiYvgv606P0lvphO-FU1fAW0H-/exec';
+  const f = document.getElementById('leadForm'), err = document.getElementById('formErr'), btn = document.getElementById('formBtn');
+  const qs = new URLSearchParams(location.search);
+  const ref = (qs.get('r') || qs.get('ref') || '').slice(0, 60);
+  const show = m => { err.textContent = m; err.hidden = false; };
+  f.addEventListener('input', e => { if (e.target.getAttribute('aria-invalid')) e.target.removeAttribute('aria-invalid'); });
+  f.addEventListener('submit', async e => {
+    e.preventDefault(); err.hidden = true;
+    const d = new FormData(f), bad = [];
+    const need = { name: 'your name', email: 'a valid email address', task: 'what you would like to automate' };
+    for (const k in need) {
+      const v = String(d.get(k) || '').trim();
+      const ok = k === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) : v.length > 1;
+      if (ok) f.elements[k].removeAttribute('aria-invalid');
+      else { f.elements[k].setAttribute('aria-invalid', 'true'); bad.push(need[k]); }
+    }
+    if (bad.length) { show('Please add ' + bad.join(', ') + '.'); f.querySelector('[aria-invalid="true"]').focus(); return; }
+    d.append('ref', ref); d.append('page', location.href.split('#')[0].slice(0, 200));
+    btn.disabled = true; btn.textContent = 'Sending...';
+    try {
+      const r = await fetch(FORM_URL, { method: 'POST', body: new URLSearchParams(d) });
+      const j = await r.json();
+      if (!j.ok) throw new Error(j.error || 'failed');
+      const first = String(d.get('name')).trim().split(/\s+/)[0];
+      document.getElementById('doneTitle').textContent = 'Thanks, ' + first + '. Your message is in.';
+      document.getElementById('doneText').textContent = "I've sent a confirmation to " + String(d.get('email')).trim() + " and I'll reply shortly to arrange a time to talk.";
+      f.hidden = true; const done = document.getElementById('formDone'); done.hidden = false; done.focus();
+    } catch (x) {
+      show("Sorry, that didn't go through. Please try again, or email shameer@shameer.pro directly.");
+      btn.disabled = false; btn.textContent = 'Send message';
+    }
   });
 }
 </script>
