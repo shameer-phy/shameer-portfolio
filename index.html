@@ -151,6 +151,7 @@ h2{font-size:clamp(30px,3.8vw,44px);max-width:20em}
 footer{background:var(--night);color:#8e97b5;font-size:13.5px;border-top:1px solid #1d2540;padding:22px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="f904ea8b-82df-4409-b979-9a804a205685" data-domains="shameer.pro"></script>
 </head>
 <body>
 
@@ -161,7 +162,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <a class="l" href="#work">Case studies</a>
     <a class="l" href="#process">Process</a>
     <a class="l" href="#faq">FAQ</a>
-    <a class="btn cta" href="#contact">Get in touch</a>
+    <a class="btn cta" href="#contact" data-umami-event="get-in-touch" data-umami-event-spot="nav">Get in touch</a>
   </div>
 </nav>
 
@@ -172,8 +173,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <h1>Put <em>AI agents</em> to work on your team's busywork</h1>
       <p class="sub">I build AI agent, n8n, UiPath and Make workflows that read emails and documents, qualify leads, answer calls and keep your systems in sync, with AI making the judgment calls and a person checking wherever it matters.</p>
       <div class="btns">
-        <a class="btn cta" href="#contact">Get in touch</a>
-        <a class="btn ghost" href="#work">Watch the case studies</a>
+        <a class="btn cta" href="#contact" data-umami-event="get-in-touch" data-umami-event-spot="hero">Get in touch</a>
+        <a class="btn ghost" href="#work" data-umami-event="watch-case-studies">Watch the case studies</a>
       </div>
       <small>A short call about one process that eats your team's time. You leave with a clear plan, whether we work together or not.</small>
     </div>
@@ -314,7 +315,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <h3 id="doneTitle">Thanks, your message is in</h3>
       <p id="doneText">I've sent a confirmation to your inbox and I'll reply shortly to arrange a time to talk.</p>
     </div>
-    <span class="mail">Prefer email? Write to <a href="mailto:shameer@shameer.pro">shameer@shameer.pro</a> · <a href="https://www.linkedin.com/in/shameerkhan">LinkedIn</a></span>
+    <span class="mail">Prefer email? Write to <a href="mailto:shameer@shameer.pro" data-umami-event="email-click">shameer@shameer.pro</a> · <a href="https://www.linkedin.com/in/shameerkhan" data-umami-event="linkedin-click">LinkedIn</a></span>
   </div>
 </section>
 
@@ -371,7 +372,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   $('svc').innerHTML = services.map(s => `<article class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[s.i]}</svg></div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.b.map(x=>`<li>${x}</li>`).join('')}</ul><ul class="tags">${s.k.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
   $('cases').innerHTML = cases.map((c,n) => `<article class="case">
     <div><div class="player" id="pl${n}"><img src="${c.img}" alt="n8n workflow canvas for ${c.t}" width="${c.w}" height="${c.h}" loading="lazy" decoding="async"><button type="button" data-n="${n}" aria-label="Play the ${c.t} walkthrough"><i aria-hidden="true">▶</i>Watch the walkthrough</button></div>
-    <a class="open" href="https://www.loom.com/share/${c.id}" target="_blank" rel="noopener">Open the video on Loom</a></div>
+    <a class="open" href="https://www.loom.com/share/${c.id}" target="_blank" rel="noopener" data-umami-event="loom-open" data-umami-event-video="${c.t}">Open the video on Loom</a></div>
     <div><h3>${c.t}</h3><p class="stack">${c.s}</p><dl><div><dt>The problem</dt><dd>${c.p}</dd></div><div><dt>What I built</dt><dd>${c.b}</dd></div><div><dt>What it does now</dt><dd>${c.r}</dd></div></dl></div></article>`).join('');
   $('faqs').innerHTML = faqs.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
   $('cases').addEventListener('click', e => {
@@ -381,6 +382,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     f.src = 'https://www.loom.com/embed/' + c.id + '?autoplay=1';
     f.title = c.t + ' walkthrough'; f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
     box.replaceChildren(f);
+    window.umami && umami.track('video-play', { video: c.t });
   });
 }
 
@@ -411,6 +413,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       const first = String(d.get('name')).trim().split(/\s+/)[0];
       document.getElementById('doneTitle').textContent = 'Thanks, ' + first + '. Your message is in.';
       document.getElementById('doneText').textContent = "I've sent a confirmation to " + String(d.get('email')).trim() + " and I'll reply shortly to arrange a time to talk.";
+      window.umami && umami.track('form-submit', { ref: ref || 'none' });
       f.hidden = true; const done = document.getElementById('formDone'); done.hidden = false; done.focus();
     } catch (x) {
       show("Sorry, that didn't go through. Please try again, or email shameer@shameer.pro directly.");
@@ -419,8 +422,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   });
 }
 </script>
-<!-- Visitor analytics (Umami, cookieless). Added once the account exists:
-<script defer src="https://cloud.umami.is/script.js" data-website-id="WEBSITE-ID"></script>
--->
+
 </body>
 </html>
