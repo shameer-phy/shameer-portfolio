@@ -148,7 +148,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   <div class="wrap">
     <div>
       <h1>Give your team its hours back with <em>automation that runs itself</em></h1>
-      <p class="sub">I build AI agent, n8n, UiPath and Make workflows that capture leads, sync your data, process documents and answer calls, with a person in the loop wherever it matters.</p>
+      <p class="sub">I build AI agent, n8n, UiPath and Make workflows that capture leads, sync your data, process documents and answer calls, with AI making the judgment calls and a person checking wherever it matters.</p>
       <div class="btns">
         <a class="btn cta" href="mailto:shameer@shameer.pro?subject=Automation%20call">Book a call</a>
         <a class="btn ghost" href="#work">Watch the case studies</a>
@@ -299,7 +299,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   };
   const services = [
     {i:'flow', t:'n8n and Make.com workflows', d:'Connect the tools your team already uses so work moves on its own, with no copy and paste.', b:['Multi-step n8n and Make.com workflows','Webhooks, REST APIs and scheduled runs','Global error handler with email alerts'], k:['n8n','Make.com','Webhooks','REST APIs']},
-    {i:'ai', t:'AI agents and LLM workflows', d:'Let AI read, score, extract and draft, while your team approves what matters.', b:['Lead and candidate scoring against your criteria','Agents that call your workflows as tools','Answers grounded in your own documents (RAG)'], k:['LLMs','AI agents','RAG','Structured output']},
+    {i:'ai', t:'AI agents and LLM workflows', d:'Agents that handle the judgment work rules cannot: they read messy emails, documents and calls, decide the next step and draft the reply, while your team approves what matters.', b:['Lead and candidate scoring against your criteria','Agents that call your workflows as tools','Answers grounded in your own documents (RAG)'], k:['LLMs','AI agents','RAG','Structured output']},
     {i:'voice', t:'AI voice agents with ElevenLabs', d:'Voice agents that answer, qualify and route calls, connected to your CRM and workflows.', b:['Built on the ElevenLabs APIs','Call outcomes written back to GoHighLevel or your CRM','Hand-off to a person when needed'], k:['ElevenLabs','n8n','GoHighLevel','APIs']},
     {i:'lead', t:'GoHighLevel and lead automation', d:'Every new lead is captured, routed and followed up without anyone retyping it.', b:['GoHighLevel (GHL) workflows and follow-ups','Facebook lead capture into GHL or your CRM','Make.com and n8n scenarios behind the scenes'], k:['GoHighLevel','Make.com','n8n','Facebook leads']},
     {i:'doc', t:'UiPath agentic automation and apps', d:'Automate end-to-end processes, legacy systems and paperwork, even where there is no API.', b:['Process orchestration with UiPath Maestro','Document processing with UiPath IXP and Document Understanding','Business apps with UiPath Apps, Coded Apps and Data Fabric'], k:['Maestro','IXP','UiPath Apps','Coded Apps','Data Fabric','Studio','Orchestrator','REFramework']},
@@ -320,14 +320,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
      r:'Priority candidates trigger a Slack alert, others get a delayed rejection, and every result and error is logged to Google Sheets.'}
   ];
   const faqs = [
-    ['What kind of processes can you automate?','Anything rule-based that moves data between tools or documents: lead handling, CRM updates, reporting, document processing, approvals, outreach and call handling. If you are unsure, bring the process to the call and I will tell you honestly whether automation is worth it.'],
+    ['What kind of work can you automate?','Two kinds. Rule-based work that moves data between tools, like CRM updates, data syncs and reporting. And judgment work that used to need a person: AI agents read messy emails, documents and calls, classify them, decide the next step and draft replies, with a human check wherever it matters. If you are unsure, bring the process to the call and I will tell you honestly whether automation is worth it.'],
     ['Which platform will you use?','The one that fits your process and budget. n8n and Make.com suit cloud tools and APIs. UiPath suits legacy systems, desktop apps and documents. I explain the trade-offs before we start.'],
     ['How is pricing worked out?','It depends on the scope. After the discovery call you get a written proposal with what gets built, the timeline and the price, so you can decide with the full picture.'],
     ['We are in a different time zone. Does that work?','Yes. I work remotely and agree overlap hours and a regular update rhythm with each client, so you always know where the build stands.'],
     ['What happens if something breaks after launch?','Workflows are built with error handling and alerts, so failures are caught early and point to the exact step. Ongoing support is available after handover.'],
     ['Will my team be able to run it?','Yes. Every handover includes a walkthrough video and notes, and I can train the people who will use it.']
   ];
-  const tools = [['AI agents',1],['n8n',1],['Make.com',1],['GoHighLevel (GHL)',1],['ElevenLabs voice agents',1],['UiPath Maestro',1],['UiPath Apps',1],['UiPath IXP',0],['Coded Apps',0],['Data Fabric',0],['Document Understanding',0],['LLMs and RAG',0],['Clay',0],['Airtable',0],['Stripe API',0],['Slack',0],['Power Automate',0]];
+  const tools = [['AI agents',1],['n8n',1],['Make.com',1],['GoHighLevel (GHL)',1],['ElevenLabs voice agents',1],['UiPath Maestro',1],['UiPath Apps',1],['UiPath IXP',0],['Coded Apps',0],['Data Fabric',0],['Document Understanding',0],['LLMs and RAG',0],['Clay',0],['Airtable',0],['Stripe API',0],['Slack',0]];
   const $ = id => document.getElementById(id);
   $('tools').innerHTML = tools.map(t => `<li${t[1]?' class="hl"':''}>${t[0]}</li>`).join('');
   $('svc').innerHTML = services.map(s => `<article class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[s.i]}</svg></div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.b.map(x=>`<li>${x}</li>`).join('')}</ul><ul class="tags">${s.k.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
