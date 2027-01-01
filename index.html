@@ -60,6 +60,11 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .proof div:first-child{border-left:0}
 .proof b{display:block;font-family:"Space Grotesk";font-size:28px;line-height:1.1}
 .proof span{color:#a5aecb;font-size:14px}
+.tools{background:var(--night2);border-top:1px solid #1d2540;color:#fff;padding:18px 0 22px}
+.tools p{margin:0 0 10px;color:#a5aecb;font-size:14px}
+.tools ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tools li{border:1px solid #2c3760;background:#18203c;border-radius:99px;padding:6px 14px;font-size:14px;font-weight:500}
+.tools li.hl{border-color:var(--blue);background:#1d2a66}
 section{padding:80px 0}
 section.alt{background:var(--pale)}
 .kick{color:var(--blue2);font-weight:600;font-size:15px;margin:0 0 10px}
@@ -143,7 +148,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   <div class="wrap">
     <div>
       <h1>Give your team its hours back with <em>automation that runs itself</em></h1>
-      <p class="sub">I build n8n, UiPath and AI agent workflows that capture leads, sync your data, process documents and answer calls, with a person in the loop wherever it matters.</p>
+      <p class="sub">I build AI agent, n8n, UiPath and Make workflows that capture leads, sync your data, process documents and answer calls, with a person in the loop wherever it matters.</p>
       <div class="btns">
         <a class="btn cta" href="mailto:shameer@shameer.pro?subject=Automation%20call">Book a call</a>
         <a class="btn ghost" href="#work">Watch the case studies</a>
@@ -173,6 +178,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <div><b>800,000+</b><span>hours of productivity gains enabled through an automation CoE I helped scale</span></div>
     <div><b>200,000+</b><span>manual hours a year saved by a team of two I led</span></div>
     <div><b>3</b><span>UiPath professional certifications</span></div>
+  </div>
+</div>
+
+<div class="tools" aria-label="Tools I build with">
+  <div class="wrap">
+    <p>Tools I build with</p>
+    <ul id="tools"></ul>
   </div>
 </div>
 
@@ -286,11 +298,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     sync:'<path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/>'
   };
   const services = [
-    {i:'flow', t:'Workflow automation', d:'Connect the tools your team already uses so work moves on its own, with no copy and paste.', b:['Multi-step n8n and Make.com workflows','Webhooks, REST APIs and scheduled runs','Global error handler with email alerts'], k:['n8n','Make.com','Webhooks','REST APIs']},
+    {i:'flow', t:'n8n and Make.com workflows', d:'Connect the tools your team already uses so work moves on its own, with no copy and paste.', b:['Multi-step n8n and Make.com workflows','Webhooks, REST APIs and scheduled runs','Global error handler with email alerts'], k:['n8n','Make.com','Webhooks','REST APIs']},
     {i:'ai', t:'AI agents and LLM workflows', d:'Let AI read, score, extract and draft, while your team approves what matters.', b:['Lead and candidate scoring against your criteria','Agents that call your workflows as tools','Answers grounded in your own documents (RAG)'], k:['LLMs','AI agents','RAG','Structured output']},
-    {i:'voice', t:'AI voice agents', d:'Voice agents that answer, qualify and route calls, connected to your CRM and workflows.', b:['Built on the ElevenLabs APIs','Call outcomes written back to your tools','Hand-off to a person when needed'], k:['ElevenLabs','APIs','CRM']},
-    {i:'lead', t:'Lead and CRM automation', d:'Every new lead is captured, routed and followed up without anyone retyping it.', b:['Facebook lead capture into your CRM','GoHighLevel flows and follow-ups','Outbound sequences with approval steps'], k:['GoHighLevel','Make.com','Facebook leads','n8n']},
-    {i:'doc', t:'UiPath RPA and documents', d:'Automate legacy systems and paperwork, even where there is no API.', b:['Attended and unattended robots','Document Understanding for invoices and forms','Apps and data with UiPath Apps and Data Fabric'], k:['Studio','Orchestrator','REFramework','Document Understanding','Coded Apps']},
+    {i:'voice', t:'AI voice agents with ElevenLabs', d:'Voice agents that answer, qualify and route calls, connected to your CRM and workflows.', b:['Built on the ElevenLabs APIs','Call outcomes written back to GoHighLevel or your CRM','Hand-off to a person when needed'], k:['ElevenLabs','n8n','GoHighLevel','APIs']},
+    {i:'lead', t:'GoHighLevel and lead automation', d:'Every new lead is captured, routed and followed up without anyone retyping it.', b:['GoHighLevel (GHL) workflows and follow-ups','Facebook lead capture into GHL or your CRM','Make.com and n8n scenarios behind the scenes'], k:['GoHighLevel','Make.com','n8n','Facebook leads']},
+    {i:'doc', t:'UiPath agentic automation and apps', d:'Automate end-to-end processes, legacy systems and paperwork, even where there is no API.', b:['Process orchestration with UiPath Maestro','Document processing with UiPath IXP and Document Understanding','Business apps with UiPath Apps, Coded Apps and Data Fabric'], k:['Maestro','IXP','UiPath Apps','Coded Apps','Data Fabric','Studio','Orchestrator','REFramework']},
     {i:'sync', t:'Data sync and reporting', d:'Keep payments, sheets and CRMs in step, and get a summary when each run finishes.', b:['Incremental syncs with de-duplication','Airtable and Google Sheets as a source of truth','Run summaries to email or Slack'], k:['Stripe','Airtable','Google Sheets','Slack']}
   ];
   const cases = [
@@ -315,7 +327,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     ['What happens if something breaks after launch?','Workflows are built with error handling and alerts, so failures are caught early and point to the exact step. Ongoing support is available after handover.'],
     ['Will my team be able to run it?','Yes. Every handover includes a walkthrough video and notes, and I can train the people who will use it.']
   ];
+  const tools = [['AI agents',1],['n8n',1],['Make.com',1],['GoHighLevel (GHL)',1],['ElevenLabs voice agents',1],['UiPath Maestro',1],['UiPath Apps',1],['UiPath IXP',0],['Coded Apps',0],['Data Fabric',0],['Document Understanding',0],['LLMs and RAG',0],['Clay',0],['Airtable',0],['Stripe API',0],['Slack',0],['Power Automate',0]];
   const $ = id => document.getElementById(id);
+  $('tools').innerHTML = tools.map(t => `<li${t[1]?' class="hl"':''}>${t[0]}</li>`).join('');
   $('svc').innerHTML = services.map(s => `<article class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[s.i]}</svg></div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.b.map(x=>`<li>${x}</li>`).join('')}</ul><ul class="tags">${s.k.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
   $('cases').innerHTML = cases.map((c,n) => `<article class="case">
     <div><div class="player" id="pl${n}"><img src="${c.img}" alt="n8n workflow canvas for ${c.t}" loading="lazy"><button type="button" data-n="${n}" aria-label="Play the ${c.t} walkthrough"><i aria-hidden="true">▶</i>Watch the walkthrough</button></div>
